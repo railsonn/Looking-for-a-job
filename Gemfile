@@ -22,7 +22,7 @@ gem "pdf-reader"
 
 gem "devise", "~> 4.9.4"
 gem "sidekiq"
-gem "redis", "~> 5.0"
+gem "redis", "~> 6.0"
 
 
 # gems para o projeto 
